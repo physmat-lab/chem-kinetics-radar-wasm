@@ -1,0 +1,10 @@
+{
+  "schema": "PHYSMAT_OPEN_CORE_MANIFEST_V3",
+  "id": "chem_kinetics_radar_wasm",
+  "pkg_name": "chem-kinetics-radar-wasm",
+  "wasm_file": "chem_kinetics_radar_wasm.wasm",
+  "wasm_bytes": 1556,
+  "wasm_sha256": "150feb79abba15ba013d93bea61a7a6fdd0783b94eb3402298e5c17ca468d8c0",
+  "zero_imports": true,
+  "sterile_leaks": 0
+}
